@@ -10,13 +10,19 @@ The code is private. This repo shows what the product does and how it gets built
 
 ## What it does
 
-| | |
-|---|---|
-| <img src="screenshots/3-bulk-upload.jpg" alt="Picking several shirt photos at once from the camera roll" width="260" /> | **Upload a whole pile at once.** Pick photos straight from the camera roll. Front and back of the same shirt can be in the same batch. |
-| <img src="screenshots/4-vision-sortering.jpg" alt="The app reading the photos and grouping them into separate shirts" width="260" /> | **Vision sorts them.** The photos are grouped into separate shirts, and each shirt gets a suggested club, season and player. It keeps working in the background, so you don't have to wait on the screen. |
-| <img src="screenshots/5-vision-forslag.jpg" alt="Confirm screen with Denmark 2023/24 suggested, size L and condition 7 out of 10" width="260" /> | **You confirm.** Check what vision found, fix it if it's wrong, add size and condition. One tap to save. |
-| <img src="screenshots/2-samling.jpg" alt="Collection view with shirts filtered by team" width="260" /> | **Your collection.** Search, filter by team, sort by newest. Shirts with offers on them are marked. |
-| <img src="screenshots/6-trojeside.jpg" alt="Single shirt page with visibility set to visible" width="260" /> | **Per shirt: private, visible or open for offers.** Others can see a visible shirt but only bid on the ones you open up. |
+<p align="center">
+  <img src="screenshots/3-bulk-upload.jpg" alt="Picking several shirt photos at once from the camera roll" width="19%" />
+  <img src="screenshots/4-vision-sortering.jpg" alt="The app reading the photos and grouping them into separate shirts" width="19%" />
+  <img src="screenshots/5-vision-forslag.jpg" alt="Confirm screen with Denmark 2023/24 suggested, size L and condition 7 out of 10" width="19%" />
+  <img src="screenshots/2-samling.jpg" alt="Collection view with shirts filtered by team" width="19%" />
+  <img src="screenshots/6-trojeside.jpg" alt="Single shirt page with visibility set to visible" width="19%" />
+</p>
+
+1. **Upload a whole pile at once.** Pick photos straight from the camera roll. Front and back of the same shirt can be in the same batch.
+2. **Vision sorts them.** The photos are grouped into separate shirts, and each shirt gets a suggested club, season and player. It keeps working in the background, so you don't have to wait on the screen.
+3. **You confirm.** Check what vision found, fix it if it's wrong, add size and condition. One tap to save.
+4. **Your collection.** Search, filter by team, sort by newest. Shirts with offers on them are marked.
+5. **Per shirt: private, visible or open for offers.** Others can see a visible shirt but only bid on the ones you open up.
 
 ## How it's built
 
